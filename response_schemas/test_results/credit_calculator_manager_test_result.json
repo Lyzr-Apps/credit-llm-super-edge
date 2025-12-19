@@ -1,0 +1,36 @@
+{
+  "agent_name": "Credit Calculator Manager",
+  "agent_id": "69453b3ff6d93e181164e558",
+  "test_message": "I need a customer support chatbot that answers from our help docs and can create Zendesk tickets",
+  "expected_purpose": "Coordinates architecture analysis and cost estimation workflow",
+  "timestamp": "2025-12-19T11:47:26.385688",
+  "is_valid_json": true,
+  "validation_errors": [
+    "Missing 'status' field",
+    "Missing 'result' field",
+    "Missing 'metadata' field (optional but recommended)"
+  ],
+  "actual_response": {
+    "architecture_type": "Single Agent",
+    "agent_count": 1,
+    "recommended_agents": [
+      {
+        "agent_type": "Chatbot Agent",
+        "role": "Customer Support",
+        "model_selection": "gpt-4-turbo"
+      }
+    ],
+    "kb_needed": true,
+    "tools_needed": [
+      "Zendesk Integration",
+      "Knowledge Base Retrieval"
+    ],
+    "cost_breakdown": {
+      "base_agent": 5,
+      "knowledge_base_integration": 2,
+      "third_party_tool_integration": 2
+    },
+    "total_credits": 9
+  },
+  "raw_response": "{\n  \"architecture_type\": \"Single Agent\",\n  \"agent_count\": 1,\n  \"recommended_agents\": [\n    {\n      \"agent_type\": \"Chatbot Agent\",\n      \"role\": \"Customer Support\",\n      \"model_selection\": \"gpt-4-turbo\"\n    }\n  ],\n  \"kb_needed\": true,\n  \"tools_needed\": [\"Zendesk Integration\", \"Knowledge Base Retrieval\"],\n  \"cost_breakdown\": {\n    \"base_agent\": 5,\n    \"knowledge_base_integration\": 2,\n    \"third_party_tool_integration\": 2\n  },\n  \"total_credits\": 9\n}"
+}

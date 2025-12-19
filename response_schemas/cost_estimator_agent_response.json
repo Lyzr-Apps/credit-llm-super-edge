@@ -1,0 +1,156 @@
+{
+  "agent_name": "Cost Estimator Agent",
+  "agent_id": "69453b4078787390cded800e",
+  "agent_purpose": "Calculate accurate credit costs for agent architectures",
+  "description": "Sub-agent that calculates costs using Lyzr pricing matrix",
+  "response_schema": {
+    "setup_costs": {
+      "agents": "number",
+      "kb": "number",
+      "tools": "number",
+      "total": "number"
+    },
+    "per_query_cost": "number",
+    "projected_costs": {
+      "100_queries": "number",
+      "1000_queries": "number",
+      "10000_queries": "number"
+    },
+    "itemized_breakdown": {
+      "agent_creation": {
+        "count": "number",
+        "cost_per_agent": "number",
+        "total": "number"
+      },
+      "knowledge_base_creation": {
+        "count": "number",
+        "cost_per_kb": "number",
+        "total": "number"
+      },
+      "tool_integration": {
+        "count": "number",
+        "cost_per_tool": "number",
+        "total": "number"
+      },
+      "query_processing": {
+        "model": "string",
+        "tokens_per_query": "number",
+        "credit_rate_per_1k_tokens": "number",
+        "cost_per_query": "number"
+      },
+      "kb_retrieval": {
+        "retrievals_per_query": "number",
+        "cost_per_retrieval": "number",
+        "cost_per_query": "number"
+      },
+      "total_per_query": "number"
+    },
+    "total_monthly_estimate": "number",
+    "recommendations": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "setup_costs": {
+      "agents": 3,
+      "kb": 50,
+      "tools": 5,
+      "total": 58
+    },
+    "per_query_cost": 6.3,
+    "projected_costs": {
+      "100_queries": 630,
+      "1000_queries": 6300,
+      "10000_queries": 63000
+    },
+    "itemized_breakdown": {
+      "agent_creation": {
+        "count": 3,
+        "cost_per_agent": 1,
+        "total": 3
+      },
+      "knowledge_base_creation": {
+        "count": 1,
+        "cost_per_kb": 50,
+        "total": 50
+      },
+      "tool_integration": {
+        "count": 1,
+        "cost_per_tool": 5,
+        "total": 5
+      },
+      "query_processing": {
+        "model": "GPT-4.1",
+        "tokens_per_query": 2000,
+        "credit_rate_per_1k_tokens": 3,
+        "cost_per_query": 6
+      },
+      "kb_retrieval": {
+        "retrievals_per_query": 1,
+        "cost_per_retrieval": 0.1,
+        "cost_per_query": 0.1
+      },
+      "total_per_query": 6.3
+    },
+    "total_monthly_estimate": 6300,
+    "recommendations": [
+      "Consider using GPT-4o or GPT-4o-mini for lower per-query costs if ultra-high accuracy is not required.",
+      "Minimize unnecessary retrievals from the knowledge base to reduce retrieval costs.",
+      "Re-use agents and KBs across use-cases to amortize setup costs.",
+      "Optimize prompts to reduce token count per query."
+    ]
+  },
+  "is_actual_tested": true,
+  "actual_test_response": {
+    "setup_costs": {
+      "agents": 3,
+      "kb": 50,
+      "tools": 5,
+      "total": 58
+    },
+    "per_query_cost": 6.3,
+    "projected_costs": {
+      "100_queries": 630,
+      "1000_queries": 6300,
+      "10000_queries": 63000
+    },
+    "itemized_breakdown": {
+      "agent_creation": {
+        "count": 3,
+        "cost_per_agent": 1,
+        "total": 3
+      },
+      "knowledge_base_creation": {
+        "count": 1,
+        "cost_per_kb": 50,
+        "total": 50
+      },
+      "tool_integration": {
+        "count": 1,
+        "cost_per_tool": 5,
+        "total": 5
+      },
+      "query_processing": {
+        "model": "GPT-4.1",
+        "tokens_per_query": 2000,
+        "credit_rate_per_1k_tokens": 3,
+        "cost_per_query": 6
+      },
+      "kb_retrieval": {
+        "retrievals_per_query": 1,
+        "cost_per_retrieval": 0.1,
+        "cost_per_query": 0.1
+      },
+      "total_per_query": 6.3
+    },
+    "total_monthly_estimate": 6300,
+    "recommendations": [
+      "Consider using GPT-4o or GPT-4o-mini for lower per-query costs if ultra-high accuracy is not required.",
+      "Minimize unnecessary retrievals from the knowledge base to reduce retrieval costs.",
+      "Re-use agents and KBs across use-cases to amortize setup costs.",
+      "Optimize prompts to reduce token count per query."
+    ]
+  },
+  "test_timestamp": "2025-12-19T11:47:37.648645",
+  "test_passed": false
+}

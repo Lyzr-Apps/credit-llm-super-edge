@@ -1,0 +1,64 @@
+{
+  "agent_name": "Cost Estimator Agent",
+  "agent_id": "69453b4078787390cded800e",
+  "test_message": "Calculate costs for: 1 manager agent, 2 sub-agents, 1 knowledge base, 1 tool (Zendesk), using GPT-4.1 model",
+  "expected_purpose": "Calculate accurate credit costs for agent architectures",
+  "timestamp": "2025-12-19T11:47:37.647935",
+  "is_valid_json": true,
+  "validation_errors": [
+    "Missing 'status' field",
+    "Missing 'result' field",
+    "Missing 'metadata' field (optional but recommended)"
+  ],
+  "actual_response": {
+    "setup_costs": {
+      "agents": 3,
+      "kb": 50,
+      "tools": 5,
+      "total": 58
+    },
+    "per_query_cost": 6.3,
+    "projected_costs": {
+      "100_queries": 630,
+      "1000_queries": 6300,
+      "10000_queries": 63000
+    },
+    "itemized_breakdown": {
+      "agent_creation": {
+        "count": 3,
+        "cost_per_agent": 1,
+        "total": 3
+      },
+      "knowledge_base_creation": {
+        "count": 1,
+        "cost_per_kb": 50,
+        "total": 50
+      },
+      "tool_integration": {
+        "count": 1,
+        "cost_per_tool": 5,
+        "total": 5
+      },
+      "query_processing": {
+        "model": "GPT-4.1",
+        "tokens_per_query": 2000,
+        "credit_rate_per_1k_tokens": 3,
+        "cost_per_query": 6
+      },
+      "kb_retrieval": {
+        "retrievals_per_query": 1,
+        "cost_per_retrieval": 0.1,
+        "cost_per_query": 0.1
+      },
+      "total_per_query": 6.3
+    },
+    "total_monthly_estimate": 6300,
+    "recommendations": [
+      "Consider using GPT-4o or GPT-4o-mini for lower per-query costs if ultra-high accuracy is not required.",
+      "Minimize unnecessary retrievals from the knowledge base to reduce retrieval costs.",
+      "Re-use agents and KBs across use-cases to amortize setup costs.",
+      "Optimize prompts to reduce token count per query."
+    ]
+  },
+  "raw_response": "{\n  \"setup_costs\": {\n    \"agents\": 3,\n    \"kb\": 50,\n    \"tools\": 5,\n    \"total\": 58\n  },\n  \"per_query_cost\": 6.3,\n  \"projected_costs\": {\n    \"100_queries\": 630,\n    \"1000_queries\": 6300,\n    \"10000_queries\": 63000\n  },\n  \"itemized_breakdown\": {\n    \"agent_creation\": {\n      \"count\": 3,\n      \"cost_per_agent\": 1,\n      \"total\": 3\n    },\n    \"knowledge_base_creation\": {\n      \"count\": 1,\n      \"cost_per_kb\": 50,\n      \"total\": 50\n    },\n    \"tool_integration\": {\n      \"count\": 1,\n      \"cost_per_tool\": 5,\n      \"total\": 5\n    },\n    \"query_processing\": {\n      \"model\": \"GPT-4.1\",\n      \"tokens_per_query\": 2000,\n      \"credit_rate_per_1k_tokens\": 3,\n      \"cost_per_query\": 6\n    },\n    \"kb_retrieval\": {\n      \"retrievals_per_query\": 1,\n      \"cost_per_retrieval\": 0.1,\n      \"cost_per_query\": 0.1\n    },\n    \"total_per_query\": 6.3\n  },\n  \"total_monthly_estimate\": 6300,\n  \"recommendations\": [\n    \"Consider using GPT-4o or GPT-4o-mini for lower per-query costs if ultra-high accuracy is not required.\",\n    \"Minimize unnecessary retrievals from the knowledge base to reduce retrieval costs.\",\n    \"Re-use agents and KBs across use-cases to amortize setup costs.\",\n    \"Optimize prompts to reduce token count per query.\"\n  ]\n}"
+}

@@ -1,0 +1,74 @@
+{
+  "agent_name": "Credit Calculator Manager",
+  "agent_id": "69453b3ff6d93e181164e558",
+  "agent_purpose": "Coordinates architecture analysis and cost estimation workflow",
+  "description": "Manager agent that orchestrates the complete credit calculation workflow",
+  "response_schema": {
+    "architecture_type": "string",
+    "agent_count": "number",
+    "recommended_agents": [
+      {
+        "agent_type": "string",
+        "role": "string",
+        "model_selection": "string"
+      }
+    ],
+    "kb_needed": "boolean",
+    "tools_needed": [
+      "string"
+    ],
+    "cost_breakdown": {
+      "base_agent": "number",
+      "knowledge_base_integration": "number",
+      "third_party_tool_integration": "number"
+    },
+    "total_credits": "number"
+  },
+  "example_response": {
+    "architecture_type": "Single Agent",
+    "agent_count": 1,
+    "recommended_agents": [
+      {
+        "agent_type": "Chatbot Agent",
+        "role": "Customer Support",
+        "model_selection": "gpt-4-turbo"
+      }
+    ],
+    "kb_needed": true,
+    "tools_needed": [
+      "Zendesk Integration",
+      "Knowledge Base Retrieval"
+    ],
+    "cost_breakdown": {
+      "base_agent": 5,
+      "knowledge_base_integration": 2,
+      "third_party_tool_integration": 2
+    },
+    "total_credits": 9
+  },
+  "is_actual_tested": true,
+  "actual_test_response": {
+    "architecture_type": "Single Agent",
+    "agent_count": 1,
+    "recommended_agents": [
+      {
+        "agent_type": "Chatbot Agent",
+        "role": "Customer Support",
+        "model_selection": "gpt-4-turbo"
+      }
+    ],
+    "kb_needed": true,
+    "tools_needed": [
+      "Zendesk Integration",
+      "Knowledge Base Retrieval"
+    ],
+    "cost_breakdown": {
+      "base_agent": 5,
+      "knowledge_base_integration": 2,
+      "third_party_tool_integration": 2
+    },
+    "total_credits": 9
+  },
+  "test_timestamp": "2025-12-19T11:47:26.386451",
+  "test_passed": false
+}
